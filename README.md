@@ -22,7 +22,7 @@ Building **[Boxpool](https://github.com/Sukhendu2002/boxpool)**. One command to 
 - [Toolbar: Improve admin bar focus state](https://github.com/WordPress/wordpress-develop/pull/12143)
 - [KSES: Allow autofocus within dialog elements](https://github.com/WordPress/wordpress-develop/pull/12255)
 
-**Gutenberg**: [31 merged PRs](https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3ASukhendu2002+is%3Amerged), including:
+**Gutenberg**: [33 merged PRs](https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3ASukhendu2002+is%3Amerged), including:
 
 - [Add new `HTMLElementControl` component](https://github.com/WordPress/gutenberg/pull/69904)
 - [Table Block: Enhance contentOnly editing experience](https://github.com/WordPress/gutenberg/pull/70114)
